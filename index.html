@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Adithya A — Machine learning &amp; backend engineering</title>
+<meta name="description" content="Eight engineering projects and field notes by Adithya A, VIT Vellore ’27. On-device vision, distributed systems and web development.">
+<link rel="stylesheet" href="edition.css">
+<script defer src="assets/signs.js"></script><script defer src="assets/recordings.js"></script><script defer src="edition.js"></script><link rel="stylesheet" href="journey.css"><script defer src="journey.js"></script></head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<header>
+<a class="brand" href="#home" aria-label="Adithya A, home"><svg viewBox="0 0 70 45" width="58" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M0 43 16 2h13l15 41H31l-2-7H15l-2 7Zm18-16h8l-4-13ZM34 9l3-7h13l17 41H53L42 14l-3 8Z"/></svg></a>
+<nav><button id="theme" aria-expanded="false" aria-controls="styles">Themes ◐</button><a class="exp" href="#industry">Experience</a><a href="#work">All work <sup>08</sup></a><a href="#about">About</a><a href="assets/Adithya-A.pdf">Resume ↗</a><a class="email" aria-label="Email Adithya" href="mailto:adithya.am05@gmail.com">Email me ↗</a></nav>
+<aside id="styles" hidden aria-label="Art direction">
+<strong>Choose a landscape</strong>
+<button data-skin="atlas"><i></i><span>Alpine light<small>Apricot sunrise · Ink blue forest</small></span></button>
+<button data-skin="polar"><i></i><span>Polar night<small>Aurora silk · Glacier blue</small></span></button>
+<button data-skin="rose"><i></i><span>Desert bloom<small>Rose dusk · Plum velvet</small></span></button>
+</aside></header>
+<div id="world" aria-hidden="true"><div id="aurora"></div><canvas id="stars"></canvas><div id="moon"></div><canvas id="panorama"></canvas></div>
+<main>
+<section id="home">
+<div id="dawn">
+<div id="landscape" aria-hidden="true"><div id="sun"></div></div>
+<div class="intro">
+<div class="meta"><i></i> Coimbatore, India &nbsp; / &nbsp; VIT Vellore ’27</div>
+<h1>Adithya A<span>.</span></h1>
+<h2>Machine learning &amp;<br>backend engineering</h2>
+<p>Available now for AI Engineer internships.<br>Available full-time from June 2027.</p>
+<a href="#industry" class="down">Explore my work ↓</a>
+</div>
+</div>
+<div class="proof">
+<a href="#cookr"><small>Cookr · AI intern ↘</small><strong>120,000</strong><span>rows checked per batch (approx.)</span></a>
+<a href="#zero"><small>Zero RideShare · Engineering ↘</small><strong>18 → 11 <em>min</em></strong><span>processing time per batch</span></a>
+<a href="#office"><small>Wireline · Full-stack intern ↘</small><strong>28</strong><span>assessment requests</span></a>
+</div></section>
+<div id="trail"><section id="industry">
+<div class="label">01 / Internships</div>
+<h2>Before a model<br>sees the data<span>.</span></h2>
+<div class="pair">
+<article id="cookr"><div class="label">Cookr · Jul–Aug 2026</div><h3>Six tables, three fixes.</h3>
+<p>About 4.2% of records had schema mismatches. Timestamp formats and missing IDs were common culprits. I fixed the three most important checks in our Python validation workflow.</p>
+<div class="viz"><strong>&lt;1%</strong> malformed rows after the fixes</div>
+<p class="caption">About 120,000 rows per batch across six operational tables.</p></article>
+<article id="zero"><div class="label">Zero RideShare · Feb–Apr 2026</div><h3>Seven minutes back.</h3>
+<p>I restructured a Python pipeline that processed over 50,000 records at a time. I added more than 25 tests and a daily report that saved roughly five hours of manual checks a week.</p>
+<div class="viz"><strong>18 → 11 min</strong><span id="duration" aria-live="polite">Before · about 18 min per batch</span><div class="speed"><i></i></div></div>
+<button id="after" aria-pressed="false">Show revised runtime →</button></article></div>
+</section>
+<section id="office" class="spread stop">
+<div><div class="label">Wireline · May–Jul 2026</div><h2>I went in to connect cables.</h2>
+<p>I ended up building the website. While wiring an office in Coimbatore, I noticed the company had no site. I pitched one to the managing director and deployed eight pages on an Ubuntu server in the office.</p>
+<p><b>The site received 28 assessment requests.</b></p>
+<a class="open" href="#case-office">Read the build notes ↗</a></div>
+<figure><img id="build" src="assets/wireline.png" alt="Wireline internship build"><figcaption>June 2026 build · Explore the request path</figcaption>
+<div id="workflow" class="picks"><button>Homepage</button><button id="showBuild">Form</button><button>Upload checks</button><button>Team alert</button></div>
+<p class="caption" id="wireNote">Original build, captured locally. No client data is sent.</p></figure>
+</section>
+<section id="echo" class="spread stop">
+<div><div class="label">02 / Experiments &nbsp; · &nbsp; EchoGesture</div>
+<h2>100 signs.<br>All offline<span>.</span></h2>
+<p>My sign recognizer got <b>159 of 258 test clips right</b> on its first choice. Each spoke represents one sign. Select one to see where the model struggled.</p>
+<p>One update of the prediction took 40.94 ms at the 95th percentile on a laptop CPU. Low light was harder to solve than speed.</p><div class="picks" id="filter"><button>All signs</button><button>All correct</button><button>Mixed</button><button>All missed</button></div><p id="filterStats" aria-live="polite"></p><a class="open" href="#case-echo">Check an individual sign ↗</a></div>
+<figure id="one"><div id="wheel" role="img" aria-label="Per-sign results, also available from Explore the 99 misses"></div>
+<div id="readout">100 signs · 258 clips</div>
+<figcaption><span><i></i> 159 correct &nbsp; <i></i> 99 missed</span><a href="#case-echo">All signs ↗</a></figcaption></figure>
+</section>
+<section id="drone" class="stop vista">
+<div><div class="label">Fire detection · Computer vision &amp; retrieval</div><h2>Send the alert first.</h2>
+<p>I split the prototype into two stages. The gateway sends a fire or smoke alert as soon as the detector flags a frame. The response plan follows once the system retrieves relevant procedures.</p>
+<p>Generating a plan took about <b>3.9 seconds</b> on average in three Gemini tests. I didn’t want that delay in the alert path.</p>
+<a class="open" href="#case-drone">Inspect the evaluation ↗</a></div>
+<figure><a href="assets/fire.jpg"><img src="assets/fire.jpg" alt="FireNet sample predictions with boxes and confidence labels"></a><figcaption>Sample predictions · 0.733 mAP@0.5 on 90 validation images · Open image for full view</figcaption></figure>
+<div id="timeline"><span>Detection</span><span id="notify">Alert sent</span><span id="plan">Plan generated · ~3.9 s</span></div>
+<button id="strategy">What if the alert waited?</button>
+<p id="alertNote" class="caption">Implemented order. Only the plan generation stage is timed here.</p>
+</section>
+<div class="twolabs"><section id="retail" class="stop">
+<div><div class="label">RetailSense · Forecasting</div><h2>Which forecast do I trust?</h2>
+<p>My model beat the baseline at the individual product level. When I added up the forecasts for 100 products, the simpler baseline predicted total weekly demand better.</p>
+<a class="open" href="#case-retail">How I tested for leakage ↗</a></div>
+<div class="forecast"><div class="label">Forecast error · 13-week holdout</div><div id="chart"></div>
+<p class="caption">Mean absolute percentage error. Lower is better.</p><button id="compare">Plan weekly volume →</button><p id="winner">For stocking individual products, the model wins by 22.7 percentage points.</p></div>
+</section>
+<section class="stop" id="recovery">
+<div><div class="label">Intrusion detection · Backend design</div><h2>Who takes over?</h2><p>When a worker stops halfway through a batch, another worker needs a way to pick up unfinished records. I designed the pipeline around Redis Streams.</p><a class="open" href="#case-network">View classifier results ↗</a></div>
+<div id="worker" data-mode="ready"><div class="label">Recovery design · Interactive illustration</div><div class="track"><i></i></div>
+<div class="stations"><b>Worker A</b><b>Pending</b><b>Worker B</b></div>
+<p id="state" aria-live="polite">Worker A reads a batch. Redis keeps it pending until the worker acknowledges it.</p>
+<button id="fault">Simulate worker failure →</button>
+<div id="matrix"><strong id="accuracy">95.91% accuracy</strong><div id="fraction">101,232 correct / 105,547 flows</div><button id="metric">Count only attacks →</button></div></div>
+</section>
+</div>
+<section id="fraud" class="stop vista">
+<div class="label">Job fraud detection &nbsp; / &nbsp; Streaming ML</div>
+<h2>147 jobs flagged.<br>121 were scams.</h2>
+<div class="fraudIntro">
+<div><p>Only 866 of 17,880 postings were fake. A model that trusted every listing would score 95.2% accuracy and catch nothing.</p>
+<p>I gave fraudulent listings more weight and tuned a Random Forest on validation data. At a cutoff of 0.28, the model sent 26 genuine jobs for review and missed 52 scams.</p>
+<a class="open" href="#case-fraud">Model decisions &amp; code ↗</a></div>
+<figure class="console">
+<div class="picks" id="screens"><button id="overview">Dashboard</button><button id="feed">Correction feed</button></div>
+<a href="assets/correction-dashboard-v2.png" id="screenShot" data-mode="overview"><img src="assets/correction-dashboard-v2.png" alt="Open the full original dashboard and human corrections feed"></a>
+<figcaption>Original stream activity · Separate from the test <a href="assets/correction-dashboard-v2.png">Enlarge ↗</a></figcaption>
+</figure></div>
+<div class="pipeline" aria-label="Processing stages"><span>Kafka<small>Incoming listings</small></span><span>Spark ML<small>5-second batches</small></span><span>PostgreSQL<small>Scored jobs</small></span><span>FastAPI + Next.js<small>Reviewer corrections</small></span></div>
+<div class="audit"><div class="label">Held-out test &nbsp; · &nbsp; 3,576 listings</div>
+<h3>Inside the review queue</h3>
+<div class="picks" id="policies"><button id="flagged">Flagged jobs</button><button id="missed">Unflagged jobs</button><button id="baseline">No screening</button></div>
+<div id="auditBody"><div><strong id="burden" aria-live="polite"></strong><p id="cost"></p></div>
+<div><div id="distribution"></div><div id="legend"></div></div></div>
+<div class="totals"><span>Precision <b>82.31%</b></span><span>Recall <b>69.94%</b></span><span>F1 <b>75.62%</b></span><a href="https://github.com/Veladicodes/Realtime-Fake-Job-Predictor/blob/main/docs/metrics.json">Test data ↗</a></div></div>
+</section>
+<section id="replay" class="stop vista">
+<div class="label">Agent replay · Recorded trace explorer</div><h2>One space broke every replay.</h2>
+<p>The timestamp writer used a space where the validator expected a T. I regenerated 44 runs with consistent timestamps. Compare any two saved runs below.</p>
+<div id="spark"></div><button id="sort">Sort by duration ↓</button>
+<div id="traces"><div><label for="traceA">First run</label><select id="traceA"></select><div id="firstRun"></div></div><div><label for="traceB">Compare with</label><select id="traceB"></select><div id="secondRun"></div></div></div>
+<p class="caption">Search was simulated. A matching trace demonstrates repeatability, not answer quality.</p>
+<a id="runLink" class="open" href="#case-replay">Open this comparison ↗</a></section>
+<section id="voice" class="stop spread">
+<div><div class="label">Speech emotion · Audio classification</div><h2>Does the ensemble help?</h2><p>I converted about 12,000 recordings to spectrograms. Three networks together beat the strongest single network by two points on the validation split.</p><a class="open" href="#case-voice">Read the evaluation ↗</a></div>
+<div><label for="cnn">Compare a model with the ensemble</label><select id="cnn"><option>EfficientNetV2-M</option><option>VGG16</option><option>DenseNet121</option></select>
+<div id="spectrum"></div><strong id="gain"></strong><p class="caption">Validation accuracy · 20% split · Each bar represents one percentage point, not recorded audio.</p></div></section>
+<section id="work"><div class="num">03 / Project index &nbsp; · &nbsp; 08</div><h2>All work<span>.</span></h2>
+<button id="discover">Try an unexplored project →</button><span class="caption" id="count"></span><div id="rows"></div></section>
+<footer id="about"><div class="num">Adithya A &nbsp; / &nbsp; Coimbatore, India</div>
+<div class="bio"><div><h2>About me<span>.</span></h2>
+<p>I’m studying information technology at VIT Vellore. In Coimbatore, a day of connecting cables turned into my first pitch to a managing director. I found that I like being involved in what happens after the code runs.</p>
+<p>At VIT I managed six cultural events with about 80 volunteers. The largest drew over 2,800 students. I graduate in May 2027 and can start full-time in June.</p></div>
+<div><h3>Experience</h3><dl><dt>Cookr</dt><dd>AI intern <span>Jul–Aug 2026</span></dd><dt>Wireline</dt><dd>Full-stack developer <span>May–Jul 2026</span></dd><dt>Zero RideShare</dt><dd>Software development <span>Feb–Apr 2026</span></dd><dt>Integra</dt><dd>Web development <span>May–Jun 2025</span></dd><dt>KalkiNI</dt><dd>Marketing <span>Sep 2024–Jul 2025</span></dd></dl></div></div>
+<a class="mail" href="mailto:adithya.am05@gmail.com">adithya.am05@gmail.com ↗</a>
+<nav><a href="assets/Adithya-A.pdf">Resume ↗</a><a href="https://github.com/Veladicodes">GitHub ↗</a><a href="https://linkedin.com/in/adithya-a-ml">LinkedIn ↗</a><a href="#home">Top ↑</a></nav>
+</footer><div id="horizon" aria-hidden="true"></div></div></main>
+<dialog aria-labelledby="title"><div class="tools"><span id="folio"></span><a id="jump" href="#work">All work</a><button id="copy">Copy link</button><button id="close">Return ×</button></div><div id="detail"></div><button id="next"></button></dialog>
+</body></html>
