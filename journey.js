@@ -232,9 +232,20 @@ const scenes=[
  '<path d="M15 94V28M33 94V14M51 94V37M69 94V22M87 94V45" stroke-width="8"/><path class="ray" d="M3 20Q26 -15 72 8"/>'
 ]
 let current=-1
+const siteHeader=$('header')
+let lastHeaderY=0
+siteHeader.addEventListener('focusin',()=>siteHeader.classList.remove('away'))
+function updateHeader(y){
+ if(y>0 && Math.abs(y-lastHeaderY)<5)return
+ const hide=y>0 && y>lastHeaderY
+ lastHeaderY=y
+ if(hide && !menuBox.hidden)show(false)
+ siteHeader.classList.toggle('away',hide)
+}
 function render(){
  pending=false
  const y=scrollY,limit=Math.max(1,document.documentElement.scrollHeight-h)
+ updateHeader(Math.max(0,Math.min(y,limit)))
  const p=clamp01(y/limit),center=y+h*.42
  let i=0
  while(i+1<points.length&&center>points[i+1])i++

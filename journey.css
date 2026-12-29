@@ -214,3 +214,8 @@ body{background:var(--wash)}
 .pipeline span:before{margin-bottom:6px}
 .totals b{display:block;margin:0}
 }
+
+header.away{transform:translateY(-105%);pointer-events:none}
+@media(prefers-reduced-motion:no-preference){
+ header{transition:transform .24s cubic-bezier(.2,.7,.2,1),filter .5s,background-color .5s}
+}
